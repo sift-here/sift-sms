@@ -1,0 +1,22 @@
+# Keys, exports of real messages and built apps never go into git
+private/
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+*.aab
+*.hprof
+.kotlin/
+
+.dart_tool/
+build/
+.flutter-plugins-dependencies
+pubspec_overrides.yaml
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+__pycache__/

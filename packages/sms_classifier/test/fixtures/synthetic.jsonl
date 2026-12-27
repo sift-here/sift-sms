@@ -1,0 +1,139 @@
+{"id": "p01", "sender": "+919876543210", "body": "Reached home, call you in 10 mins", "contact": true, "category": "personal", "sub": null, "otp": null}
+{"id": "p02", "sender": "9000012345", "body": "Happy birthday! Party at 8?", "contact": true, "category": "personal", "sub": null, "otp": null}
+{"id": "p03", "sender": "+91 90000 12345", "body": "My new PIN is 4421, dont tell anyone", "contact": true, "category": "personal", "sub": null, "otp": null}
+{"id": "p04", "sender": "+919811122233", "body": "Hey, is this still your number?", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "p05", "sender": "9876501234", "body": "Can you send the photos from yesterday", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "p06", "sender": "+14155550101", "body": "Landed in SF, will call tomorrow", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "p07", "sender": "+919900011122", "body": "Paid you Rs 500 for dinner via GPay", "contact": true, "category": "personal", "sub": null, "otp": null}
+{"id": "p08", "sender": "08041234567", "body": "This is Dr Mehta clinic, your appointment is confirmed for Monday", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "p09", "sender": "+919812300000", "body": "Meet at 1030 near the gate", "contact": true, "category": "personal", "sub": null, "otp": null}
+{"id": "p10", "sender": "+919845098450", "body": "Sorry, wrong number", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "p11", "sender": "9000000001", "body": "Sale at the mall today, coming?", "contact": true, "category": "personal", "sub": null, "otp": null}
+{"id": "p12", "sender": "+44 7700 900123", "body": "Hi, it is Sam from the conference", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "p13", "sender": "+919765432100", "body": "Your OTP joke was funny", "contact": true, "category": "personal", "sub": null, "otp": null}
+{"id": "p14", "sender": "+919123456780", "body": "ok", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "p15", "sender": "9123456780", "body": "On my way, 5 min", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "p16", "sender": "+918888877777", "body": "Flat 20% off at my shop for you bro", "contact": true, "category": "personal", "sub": null, "otp": null}
+{"id": "x01", "sender": "+919812345678", "body": "Your OTP for login is 553201. Do not share it with anyone.", "contact": false, "category": "transactions", "sub": "otp", "otp": "553201"}
+{"id": "x02", "sender": "9212345678", "body": "123987 is your verification code for QuickPay", "contact": false, "category": "transactions", "sub": "otp", "otp": "123987"}
+{"id": "x03", "sender": "+918000012345", "body": "Dear user, use 4471 as your one time password", "contact": false, "category": "transactions", "sub": "otp", "otp": "4471"}
+{"id": "t01", "sender": "AX-HDFCBK-T", "body": "Rs 2,500.00 debited from A/c XX1234 on 20-11-26 to VPA shop@okaxis. UPI Ref 432112345678. Not you? Call 18002586161", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t02", "sender": "VM-ICICIT-T", "body": "INR 1,299.00 spent on ICICI Bank Card XX9876 at AMAZON on 20-Nov-26. Avl Lmt: INR 85,000.00", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t03", "sender": "JD-SBIINB-T", "body": "Your a/c no. XXXXXXXX5678 is credited by Rs.15,000.00 on 19Nov26 by NEFT. -SBI", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t04", "sender": "AX-HDFCBK-T", "body": "482913 is the OTP for txn of INR 4,500.00 at FLIPKART on HDFC Bank card ending 4321. Valid for 10 mins. Do not share.", "contact": false, "category": "transactions", "sub": "otp", "otp": "482913"}
+{"id": "t05", "sender": "VK-AXISBK-T", "body": "OTP for transaction of INR 4500 on Axis Bank card ending 4321 is 778812. Never share your OTP.", "contact": false, "category": "transactions", "sub": "otp", "otp": "778812"}
+{"id": "t06", "sender": "BZ-KOTAKB-T", "body": "Never share your OTP with anyone. A/c XX9876 debited with Rs 2000 on 20-11-2026.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t07", "sender": "AD-PAYTMB-T", "body": "Received Rs 350 from Ravi in your Paytm Payments Bank a/c. Balance: Rs 1,204.50", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t08", "sender": "JM-AMAZON-T", "body": "Your Amazon OTP is 118274. Do not share it with anyone.", "contact": false, "category": "transactions", "sub": "otp", "otp": "118274"}
+{"id": "t09", "sender": "VM-SWIGGY-T", "body": "Your Swiggy verification code is 4417", "contact": false, "category": "transactions", "sub": "otp", "otp": "4417"}
+{"id": "t10", "sender": "AX-ZOMATO-T", "body": "1739 is your Zomato login code. It is valid for 5 minutes.", "contact": false, "category": "transactions", "sub": "otp", "otp": "1739"}
+{"id": "t11", "sender": "AD-GOOGLE-T", "body": "G-582012 is your Google verification code.", "contact": false, "category": "transactions", "sub": "otp", "otp": "582012"}
+{"id": "t12", "sender": "JD-IRCTCI-T", "body": "OTP 5521 for IRCTC login, valid till 20 Nov 2026 23:59.", "contact": false, "category": "transactions", "sub": "otp", "otp": "5521"}
+{"id": "t13", "sender": "AX-ICICIT-T", "body": "Use 7731 as your login code for iMobile. Valid for 5 mins. Do not share.", "contact": false, "category": "transactions", "sub": "otp", "otp": "7731"}
+{"id": "t14", "sender": "VM-HDFCBK-T", "body": "Your one time password is 39103812 for NetBanking. HDFC Bank never asks for OTP.", "contact": false, "category": "transactions", "sub": "otp", "otp": "39103812"}
+{"id": "t15", "sender": "BP-SBIUPI-T", "body": "Dear SBI UPI user, your A/c X4567 debited by Rs120.0 on 20Nov26 trf to SWIGGY Refno 532412345678.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t16", "sender": "AX-FLPKRT-T", "body": "Your order for Redmi Buds has been delivered. Rate your experience at fkrt.it/abc", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t17", "sender": "VM-AIRTEL-T", "body": "Recharge of Rs 299 successful for 90xxxxxx00. Validity 28 days.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t18", "sender": "JM-JIOINF-T", "body": "Payment of Rs 666 received for Jio number 90xxxxxx11. Thank you.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t19", "sender": "AX-AXISBK-T", "body": "INR 10,000.00 withdrawn at ATM on 20-11-26 from A/c XX7788. Avl Bal INR 42,110.50", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t20", "sender": "VK-KOTAKB-T", "body": "Do not share OTP. OTP is 902341 for Kotak811 login. Valid till 10:45 PM", "contact": false, "category": "transactions", "sub": "otp", "otp": "902341"}
+{"id": "t21", "sender": "AD-PHONPE-T", "body": "Your PhonePe verification code is 662210. Valid for 10 minutes.", "contact": false, "category": "transactions", "sub": "otp", "otp": "662210"}
+{"id": "t22", "sender": "AX-CREDCL-T", "body": "Payment of Rs 12,430 received towards your HDFC credit card XX1122. Thank you", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t23", "sender": "JD-UBERIN-T", "body": "4810 is your Uber code. Never share this code.", "contact": false, "category": "transactions", "sub": "otp", "otp": "4810"}
+{"id": "t24", "sender": "AX-BLUDRT-T", "body": "Your shipment AWB 7712345678 is out for delivery today.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "t25", "sender": "VM-HDFCBK-T", "body": "EMI of Rs 4,210 for loan a/c XX3344 is due on 05-12-2026. Please maintain balance.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "s01", "sender": "AX-DELHVY-S", "body": "Your package from Meesho will be delivered today between 10 AM and 6 PM.", "contact": false, "category": "transactions", "sub": "service", "otp": null}
+{"id": "s02", "sender": "VM-APOLLO-S", "body": "Your appointment with Dr Rao is confirmed for 22-Nov at 11:30 AM.", "contact": false, "category": "transactions", "sub": "service", "otp": null}
+{"id": "s03", "sender": "JD-PRACTO-S", "body": "Reminder: your teleconsultation starts in 15 minutes.", "contact": false, "category": "transactions", "sub": "service", "otp": null}
+{"id": "s04", "sender": "AX-MYNTRA-S", "body": "Your Myntra OTP is 330912. Valid for 10 minutes.", "contact": false, "category": "transactions", "sub": "otp", "otp": "330912"}
+{"id": "s05", "sender": "VK-OLACAB-S", "body": "Your driver Suresh is arriving in a white Swift KA01AB1234.", "contact": false, "category": "transactions", "sub": "service", "otp": null}
+{"id": "s06", "sender": "AD-BIGBSK-S", "body": "Your bigbasket order is packed and will be delivered by 7 PM.", "contact": false, "category": "transactions", "sub": "service", "otp": null}
+{"id": "s07", "sender": "VM-AIRTEL-S", "body": "Your Airtel bill of Rs 499 is due on 25-Nov-2026.", "contact": false, "category": "transactions", "sub": "service", "otp": null}
+{"id": "s08", "sender": "JM-ACTFIB-S", "body": "Scheduled maintenance in your area on 21 Nov from 2 AM to 4 AM.", "contact": false, "category": "transactions", "sub": "service", "otp": null}
+{"id": "g01", "sender": "AX-UIDAI-G", "body": "Aadhaar OTP for authentication is 718293. Valid for 10 mins. Do not share.", "contact": false, "category": "transactions", "sub": "otp", "otp": "718293"}
+{"id": "g02", "sender": "VM-ECISMS-G", "body": "Your voter ID application has been approved. Download e-EPIC at voters.eci.gov.in", "contact": false, "category": "transactions", "sub": "government", "otp": null}
+{"id": "g03", "sender": "JD-MYGOVT-G", "body": "Heat wave alert for your district on 21 Nov. Stay hydrated.", "contact": false, "category": "transactions", "sub": "government", "otp": null}
+{"id": "g04", "sender": "AD-CBDTIT-G", "body": "Your income tax refund of Rs 4,520 has been processed.", "contact": false, "category": "transactions", "sub": "government", "otp": null}
+{"id": "g05", "sender": "VK-NHAIGV-G", "body": "FASTag balance low for vehicle KA01AB1234. Please recharge.", "contact": false, "category": "transactions", "sub": "government", "otp": null}
+{"id": "q01", "sender": "AX-MYNTRA-P", "body": "End of Season Sale! Flat 50% off on top brands. Shop now: myntr.it/x1", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q02", "sender": "VM-FLPKRT-P", "body": "Big Billion Days are back! Up to 80% off on mobiles. T&C apply.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q03", "sender": "JD-HDFCBK-P", "body": "Pre-approved personal loan of Rs 5,00,000 at 10.5% p.a. Apply now.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q04", "sender": "AD-AIRTEL-P", "body": "Get 2GB extra data on recharge of Rs 299. Recharge now!", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q05", "sender": "VK-ZOMATO-P", "body": "Hungry? Get 60% off on your next order with code TREAT60", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q06", "sender": "AX-SWIGGY-P", "body": "Your favourite biryani is back. Order now and get free delivery", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q07", "sender": "BP-NYKAAF-P", "body": "Exclusive offer for you: buy 1 get 1 on lipsticks. Today only.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q08", "sender": "VM-PAYTMB-P", "body": "Win cashback up to Rs 1000 on bill payments this weekend.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q09", "sender": "JM-AJIOLF-P", "body": "New arrivals just dropped. Explore the collection.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q10", "sender": "AX-ICICIT-P", "body": "Your credit card is eligible for an upgrade with lifetime free benefits.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q11", "sender": "VM-MEESHO-P", "body": "Hi! Use code 2468 to get extra discount.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q12", "sender": "AD-JIOINF-P", "body": "Upgrade to JioFiber at just Rs 399/month. Book now.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q13", "sender": "VK-BMSHOW-P", "body": "Movie Night: Flat Rs 150 off on 2 tickets. Book now on BookMyShow.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q14", "sender": "AX-URBNCO-P", "body": "Get your home deep cleaned at 30% off this week.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "q15", "sender": "JD-LENSKT-P", "body": "Buy 1 get 1 free on eyeglasses. Visit your nearest store.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "o01", "sender": "AX-HDFCBK", "body": "Rs 1,000.00 debited from A/c XX1234 on 12-03-24 to VPA abc@ybl. UPI Ref 410012345678.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o02", "sender": "VM-ICICIB", "body": "Dear Customer, 228834 is your OTP for NetBanking login. Do not share it.", "contact": false, "category": "transactions", "sub": "otp", "otp": "228834"}
+{"id": "o03", "sender": "AD-AMAZON", "body": "Get up to 70% off on electronics. Shop now. T&C apply.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "o04", "sender": "JD-SBIINB", "body": "Your A/c XX5678 credited with Rs 25,000.00 on 01-02-24. Avl Bal Rs 1,02,345.00", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o05", "sender": "HDFCBK", "body": "OTP is 551230 for transaction at MYNTRA. Valid for 5 mins.", "contact": false, "category": "transactions", "sub": "otp", "otp": "551230"}
+{"id": "o06", "sender": "VM-FLPKRT", "body": "Your order #OD1234567 has been shipped and will reach you by Friday.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o07", "sender": "AX-ZOMATO", "body": "Flat 50% off on your first 3 orders. Order now!", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "o08", "sender": "BZ-PAYTMB", "body": "You have received Rs 750 from Anil. Updated balance Rs 2,340.00", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o09", "sender": "VK-SWIGGY", "body": "4421 is your Swiggy OTP. Do not share it with anyone.", "contact": false, "category": "transactions", "sub": "otp", "otp": "4421"}
+{"id": "o10", "sender": "AD-AIRTEL", "body": "Dear customer, your bill of Rs 599 is due on 10-04-24. Pay now to avoid late fees.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o11", "sender": "JD-MYNTRA", "body": "Hurry! Sale ends tonight. Extra 10% off on prepaid orders.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "o12", "sender": "VM-AXISBK", "body": "Your Axis Bank Credit Card XX4455 has been used for INR 3,450 at DMART.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o13", "sender": "AX-JIOINF", "body": "Your daily data limit has been reached. Speed reduced to 64 Kbps.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o14", "sender": "VK-KOTAKB", "body": "Congratulations! You are eligible for a pre-approved loan up to Rs 3 lakh.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "o15", "sender": "AD-IRCTCI", "body": "PNR 4512345678, Train 12627, Dt 15-12-24, Coach S5 Berth 32. Have a happy journey.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o16", "sender": "JM-OLACAB", "body": "Your OTP for the ride is 8812. Share it with the driver to start.", "contact": false, "category": "transactions", "sub": "otp", "otp": "8812"}
+{"id": "o17", "sender": "56767", "body": "Your request for missed call alerts is activated.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o18", "sender": "AX-BMSHOW", "body": "Booking confirmed: 2 tickets for Dune 3 on 21 Nov, Screen 4. Booking ID 7781234.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o19", "sender": "VM-NYKAAF", "body": "Your Nykaa order of Rs 1,250 has been placed successfully.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o20", "sender": "VK-PHONPE", "body": "Rs 200 paid to Chai Point. UPI Ref No 512398765432.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o21", "sender": "AD-CREDCL", "body": "Win up to Rs 5000 cashback on your next credit card bill payment!", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "o22", "sender": "JD-UIDAIX", "body": "Your Aadhaar has been successfully updated. URN 1234567890.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o23", "sender": "AX-GOIBIB", "body": "Flight 6E 2134 BLR-DEL on 22 Nov departs 06:15. Web check-in is open.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o24", "sender": "VM-LICIND", "body": "Premium of Rs 12,500 for policy 123456789 is due on 28-11-2026.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "o25", "sender": "Google", "body": "G-773311 is your Google verification code.", "contact": false, "category": "transactions", "sub": "otp", "otp": "773311"}
+{"id": "e01", "sender": "AX-AMAZON-T", "body": "Your OTP is 4 digits long. Enter OTP 6631 to verify.", "contact": false, "category": "transactions", "sub": "otp", "otp": "6631"}
+{"id": "e02", "sender": "VM-HDFCBK-T", "body": "OTP for adding beneficiary is 912034. If not you, call 1800 202 6161.", "contact": false, "category": "transactions", "sub": "otp", "otp": "912034"}
+{"id": "e03", "sender": "JD-SBIINB-T", "body": "Rs 5,000 transferred to John. OTP not required. Ref 4455667.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "e04", "sender": "VK-AXISBK-T", "body": "Txn OTP: 554433. Amount: INR 7,500.00. Valid for 3 minutes.", "contact": false, "category": "transactions", "sub": "otp", "otp": "554433"}
+{"id": "e05", "sender": "AD-PAYTMB-T", "body": "Login attempt on 20/11/2026 at 10:42. OTP is 2290.", "contact": false, "category": "transactions", "sub": "otp", "otp": "2290"}
+{"id": "e06", "sender": "VM-KOTAKB-T", "body": "Your Kotak debit card ending 7788 was used. If not you, reply BLOCK. No OTP shared.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "f01", "sender": "59000011", "body": "<#> Your ChatApp code: 381-904 Do not share this code. abcXyz12", "contact": false, "category": "transactions", "sub": "otp", "otp": "381904"}
+{"id": "f02", "sender": "MyOp-S", "body": "Thanks for recharging with plan 199, data pack activated for 28 days", "contact": false, "category": "transactions", "sub": "service", "otp": null}
+{"id": "f03", "sender": "1909", "body": "The porting code for your number 90xxxxxx00 is ZX482910, valid upto 30-11-26 23:59.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "f04", "sender": "AX-SHOPIN", "body": "OTP:607182 for login. Valid for 10 mins.", "contact": false, "category": "transactions", "sub": "otp", "otp": "607182"}
+{"id": "f05", "sender": "JD-QUIKAP", "body": "Your delivery code is 550311. Share it only with the delivery partner.", "contact": false, "category": "transactions", "sub": "otp", "otp": "550311"}
+{"id": "f06", "sender": "59000022", "body": "448120 is your PhotoApp code. Do not share it.", "contact": false, "category": "transactions", "sub": "otp", "otp": "448120"}
+{"id": "b01", "sender": "VM-SBIINB", "body": "Dear Customer, Rs 500.00 debited from A/c XX1234 on 20Nov26 to VPA grocer@oksbi (UPI Ref No 532198765432). If not done by you, SMS BLOCK 1234 to 9223008333 immediately. Never share OTP with anyone. -SBI", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b02", "sender": "AD-SBICRD-T", "body": "Txn of Rs.1,23,456.78 on SBI Card ending 5678 at RELIANCE DIGITAL on 20/11/26. If not done by you, Call 39020202. Never share your OTP/PIN with anyone.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b03", "sender": "JD-HDFCBK", "body": "Spent Rs.2500 On HDFC Bank Card 1234 At SWIGGY On 2026-11-20:20:15:01. Not You? To Block and Reissue, SMS BLOCK CC 1234 to 7308080808. Do not share OTP.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b04", "sender": "AX-ICICIT", "body": "ICICI Bank Acct XX321 debited Rs 5,000.00 on 20-Nov-26; MERCHANT credited. UPI:532412345678. Call 18002662 for dispute. OTP never asked by bank.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b05", "sender": "AX-KOTAKB-T", "body": "Rs.1,200.00 debited from a/c XX1234 on 20-11-26 towards UPI/532198765432. Never share your OTP/PIN with anyone. For help call 1860 266 2666 - Kotak Bank", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b06", "sender": "VM-HDFCBK", "body": "Update: INR 3,000.00 debited from HDFC Bank A/c XX5566 on 20-NOV-26. Info: UPI-MERCHANT. Avl bal: INR 12,345.00. Not you? Call 1800 202 6161. Never share OTP.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b07", "sender": "VM-ICICIB", "body": "OTP is 553311 for transaction of INR 2,000.00 at merchant 10045678 on ICICI Bank Card XX9876. OTP is valid for 3 mins. Do not share it with anyone.", "contact": false, "category": "transactions", "sub": "otp", "otp": "553311"}
+{"id": "b08", "sender": "VM-BANKOT", "body": "Use 482913 to authenticate txn of Rs 999 at MYNTRA on your card XX1111. Never share OTP. Report fraud at 1930.", "contact": false, "category": "transactions", "sub": "otp", "otp": "482913"}
+{"id": "b09", "sender": "VM-CHATGM", "body": "ChatGram code: 51234 You can also tap on this link to log in: cg.me/login/51234", "contact": false, "category": "transactions", "sub": "otp", "otp": "51234"}
+{"id": "b10", "sender": "VM-APPXYZ", "body": "Code: 778899 for login to AppXyz. Do not share.", "contact": false, "category": "transactions", "sub": "otp", "otp": "778899"}
+{"id": "b11", "sender": "VM-ZOMATO", "body": "Your OTP is ABX12K for order 457812. Share it with the delivery partner.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b12", "sender": "VM-PNBSMS", "body": "OTP for payment of 2500 to MERCHANT is 908172. Valid for 5 minutes. Do not share.", "contact": false, "category": "transactions", "sub": "otp", "otp": "908172"}
+{"id": "b13", "sender": "VM-AXISBK", "body": "Your OTP for transaction amount 12500 at AMAZON is 4321. Never share it.", "contact": false, "category": "transactions", "sub": "otp", "otp": "4321"}
+{"id": "b14", "sender": "VM-DOMINO", "body": "Your coupon code is 5566. Get 2 pizzas at Rs 199. Order now on the app!", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "b15", "sender": "VM-BIGBAZ", "body": "Mega SALE this weekend! Your discount code: 1500. Flat 20% off on groceries.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "b16", "sender": "VM-DELHVY", "body": "Your area PIN code 110001 is serviceable. Order now and get it delivered tomorrow.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "b17", "sender": "AD-MYNTRA-P", "body": "Your exclusive code is 4455 for 40% off. Shop now!", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "b18", "sender": "VM-AIRTEL", "body": "Your Airtel bill of Rs 499 is generated for Nov. Pay by 25-Nov-26 and get 5% cashback on the Thanks app.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b19", "sender": "VM-CREDCL", "body": "Congratulations! Your credit card bill of Rs 23,456 has been paid successfully. Earn rewards on every payment.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b20", "sender": "AX-SBIOTP", "body": "आपका ओटीपी 445566 है। इसे किसी के साथ साझा न करें।", "contact": false, "category": "transactions", "sub": "otp", "otp": "445566"}
+{"id": "b21", "sender": "+919000012345", "body": "Meet at 5. The flat no is 1203, code is 4321", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "b22", "sender": "+919811100000", "body": "the wifi code is 8842, gate code: 1199", "contact": false, "category": "personal", "sub": null, "otp": null}
+{"id": "b23", "sender": "VM-SECURE", "body": "OTP valid till 2026 for your account. Login code was used at 1030 hrs.", "contact": false, "category": "transactions", "sub": null, "otp": null}
+{"id": "b24", "sender": "VM-AMAZON", "body": "Your order 405-1234567-7654321 is out for delivery. Share OTP 6721 with the delivery agent to receive it.", "contact": false, "category": "transactions", "sub": "otp", "otp": "6721"}
+{"id": "b26", "sender": "VM-OLACAB", "body": "Hi, your booking code is 4512 for your Ola trip. OTP is 7788, share with driver.", "contact": false, "category": "transactions", "sub": "otp", "otp": "7788"}
+{"id": "b27", "sender": "VM-APPXYZ", "body": "Enter SMS code 482913 to verify your number on AppXyz.", "contact": false, "category": "transactions", "sub": "otp", "otp": "482913"}
+{"id": "b28", "sender": "VM-HDFCBK", "body": "Convert your purchase into No Cost EMI! EMI on Rs 50,000 paid via your card. Apply now.", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "b29", "sender": "VM-PAYTMX", "body": "Payment successful? Get Rs 100 cashback on your first electricity bill payment. Use code BILL100", "contact": false, "category": "promotions", "sub": null, "otp": null}
+{"id": "b30", "sender": "AX-SBIOTP", "body": "आपका वन टाइम पासवर्ड 445566 है। किसी को न बताएं।", "contact": false, "category": "transactions", "sub": "otp", "otp": "445566"}
+{"id": "b25", "sender": "JM-JIOINF-S", "body": "Your Jio number 90xxxxxx11 plan Rs 349 expires on 22-Nov-26 23:59. Dial 1991 to know balance and validity. Recharge at jio.com/r/abc.", "contact": false, "category": "transactions", "sub": "service", "otp": null}

@@ -1,0 +1,31 @@
+# Stated one-time codes: code<TAB>validMs<TAB>body; "-" = none.
+# Read by the Dart test and by the app's OtpCheckTest.kt (the Kotlin pop-up). Every message is invented:
+# never paste a real SMS here.
+# In bodies, \n is a newline and \uXXXX any character.
+553201	600000	Your OTP is 553201. Valid for 10 mins
+4821	-	OTP: 4821 for login. Do not share it with anyone.
+482913	-	482913 is your OTP for txn of Rs 2500 at AMAZON
+123456	-	123456 is your Amazon verification code
+654321	-	<#> 654321 is your code for Sift
+7788	-	Use 7788 as your one time password
+445566	-	OTP for transaction of Rs 2,500.00 at Flipkart is 445566
+-	-	INR 2,000.00 debited from A/c XX1234 on 20-11-26. Avl Bal 45000. Never share OTP with anyone. -Bank
+-	-	Rs 500 credited to your a/c. Available balance 82345. Do not share your OTP or PIN with anyone.
+-	-	Card statement: total due Rs 10,000, min due 1234, due 05-01. OTP is never asked by the bank.
+-	-	Rs 2000 spent on card XX1234 using OTP at AMAZON on 20 Nov, avl limit is 45000
+-	-	OTP verified for txn of Rs 2000, available balance is 45000
+-	-	45000 is your available balance after OTP-verified txn
+-	-	Use promo code 4455 for 10% off
+9081	300000	Your Sift login code is 9081. It expires in 5 minutes.
+66778899	7200000	Your OTP is 66778899, valid for 2 hrs
+314159	90000	Your verification code is 314159 (valid for 90 seconds)
+582012	-	G-582012 is your Google verification code. Don't share it.
+271828	-	Your OTP\u00A0is 271828 for the app
+4512	-	आपका ओटीपी 4512 है। इसे किसी के साथ साझा न करें।
+3581	-	Your code: 3581. Keep it to yourself.
+-	-	Dear Customer, your account no XXXXXXXX1234 is debited with INR 750.00 on 05-Jan-2026. Never share OTP.
+7766	-	PNR:4512678901,TRN:12345,DOJ:21-11-26,SL. OTP for seat change is 7766
+640215	-	Your QuickPay OTP is 640215 @quickpay.example Ab1Cd2Ef3Gh
+720415	-	Please share delivery code:720415 with the rider, For help call:9000000001
+123456	-	Login OTP is 123-456 for Sift web
+4512	-	Your OTP is 4512\nValid till 10:45 am
