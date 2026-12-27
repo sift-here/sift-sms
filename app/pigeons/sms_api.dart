@@ -216,8 +216,8 @@ abstract class SmsAppApi {
   /// channel); App info where a phone has no such page.
   void openNotificationSettings();
 
-  /// This build's number, as Android has it: the version name is 0.1.0
-  /// in every build.
+  /// This build's number, as Android has it: it goes up with every
+  /// build.
   int buildNumber();
 
   /// Active SIMs; empty without READ_PHONE_STATE or with no SIM.
@@ -255,6 +255,11 @@ abstract class SmsAppApi {
   /// may be gone from the store: match id and date.
   @async
   List<MessageRef> flashMessages();
+
+  /// Sent / delivered times and flash marks from a backup. A message
+  /// already known here keeps its own.
+  @async
+  void restoreLogs(List<DeliveryState> delivery, List<MessageRef> flash);
 
   /// The phone's dialer with [number] filled in — nothing is dialled.
   void openDialer(String number);

@@ -952,8 +952,8 @@ class SmsAppApi {
     );
   }
 
-  /// This build's number, as Android has it: the version name is 0.1.0
-  /// in every build.
+  /// This build's number, as Android has it: it goes up with every
+  /// build.
   Future<int> buildNumber() async {
     final pigeonVar_channelName =
         'dev.flutter.pigeon.sift.SmsAppApi.buildNumber$pigeonVar_messageChannelSuffix';
@@ -1127,7 +1127,8 @@ class SmsAppApi {
     return (pigeonVar_replyValue! as List<Object?>).cast<DeliveryState>();
   }
 
-  /// Every received message Sift SMS recorded as a flash SMS (class 0). Some may be gone from the store: match id and date.
+  /// Every received message Sift SMS recorded as a flash SMS (class 0). Some
+  /// may be gone from the store: match id and date.
   Future<List<MessageRef>> flashMessages() async {
     final pigeonVar_channelName =
         'dev.flutter.pigeon.sift.SmsAppApi.flashMessages$pigeonVar_messageChannelSuffix';
@@ -1145,6 +1146,31 @@ class SmsAppApi {
       isNullValid: false,
     );
     return (pigeonVar_replyValue! as List<Object?>).cast<MessageRef>();
+  }
+
+  /// Sent / delivered times and flash marks from a backup. A message
+  /// already known here keeps its own.
+  Future<void> restoreLogs(
+    List<DeliveryState> delivery,
+    List<MessageRef> flash,
+  ) async {
+    final pigeonVar_channelName =
+        'dev.flutter.pigeon.sift.SmsAppApi.restoreLogs$pigeonVar_messageChannelSuffix';
+    final pigeonVar_channel = BasicMessageChannel<Object?>(
+      pigeonVar_channelName,
+      pigeonChannelCodec,
+      binaryMessenger: pigeonVar_binaryMessenger,
+    );
+    final Future<Object?> pigeonVar_sendFuture = pigeonVar_channel.send(
+      <Object?>[delivery, flash],
+    );
+    final pigeonVar_replyList = await pigeonVar_sendFuture as List<Object?>?;
+
+    _extractReplyValueOrThrow(
+      pigeonVar_replyList,
+      pigeonVar_channelName,
+      isNullValid: true,
+    );
   }
 
   /// The phone's dialer with [number] filled in — nothing is dialled.

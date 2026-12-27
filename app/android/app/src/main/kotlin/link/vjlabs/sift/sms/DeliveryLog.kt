@@ -35,6 +35,29 @@ class DeliveryLog private constructor(context: Context) :
 
   fun delivered(id: Long, date: Long, at: Long) = upsert(id, date) { put("delivered_at", at) }
 
+  /** A row from a backup; one already here stays as it is. */
+  fun restore(id: Long, date: Long, sentAt: Long?, deliveredAt: Long?, failed: Boolean) {
+    val values = ContentValues().apply {
+      put("id", id)
+      put("date", date)
+      if (sentAt == null) putNull("sent_at") else put("sent_at", sentAt)
+      if (deliveredAt == null) putNull("delivered_at") else put("delivered_at", deliveredAt)
+      put("failed", if (failed) 1 else 0)
+    }
+    writableDatabase.insertWithOnConflict("delivery", null, values, SQLiteDatabase.CONFLICT_IGNORE)
+  }
+
+  /** Rows from a backup, all or none; a row already here stays as it is. */
+  fun restore(rows: List<DeliveryState>) = writableDatabase.run {
+    beginTransaction()
+    try {
+      for (r in rows) restore(r.id, r.date, r.sentAt, r.deliveredAt, r.failed)
+      setTransactionSuccessful()
+    } finally {
+      endTransaction()
+    }
+  }
+
   /** Deleted messages: their times would otherwise wait for a reused id. */
   fun forget(refs: List<Pair<Long, Long>>) {
     val db = writableDatabase

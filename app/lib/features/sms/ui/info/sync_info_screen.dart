@@ -1,20 +1,30 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../../data/sms_backup.dart';
 import '../../data/sms_repository.dart';
 import '../app_name.dart';
 import '../inbox/inbox_tabs.dart';
+import '../../../../shell/backup.dart';
 import '../../../../shell/format.dart';
 import '../../../../shell/look/parts.dart';
 import '../../../../shell/look/when.dart' as times;
 import 'old_otps_screen.dart';
+import 'sms_backup_work.dart';
 
 /// Storage: the old OTPs and how long they stay, then how
 /// many messages are here, when the phone was last read, the space used.
 class SyncInfoScreen extends StatefulWidget {
-  const SyncInfoScreen({super.key, required this.repository});
+  const SyncInfoScreen({
+    super.key,
+    required this.repository,
+    this.files = const PhoneBackupFiles(),
+  });
 
   final SmsRepository repository;
+
+  /// Android's file screens (tests pass their own).
+  final BackupFiles files;
 
   @override
   State<SyncInfoScreen> createState() => _SyncInfoScreenState();
@@ -22,6 +32,10 @@ class SyncInfoScreen extends StatefulWidget {
 
 class _SyncInfoScreenState extends State<SyncInfoScreen> {
   late Future<SyncInfo> _info = widget.repository.syncInfo();
+  late final _backup = SmsBackupWork(
+    SmsBackup(widget.repository),
+    widget.files,
+  );
 
   /// Reads the numbers again — no sync.
   void _reload() {
@@ -195,7 +209,7 @@ class _SyncInfoScreenState extends State<SyncInfoScreen> {
   /// Which app handles SMS; null when unknown / no phone.
   bool? _isDefault;
 
-  /// Which build this is; every one's version name is 0.1.0.
+  /// Which build this is, by its number.
   int? _build;
 
   Future<void> _loadBuild() async {
@@ -261,6 +275,8 @@ class _SyncInfoScreenState extends State<SyncInfoScreen> {
             SetRow(title: 'Version', line: '$siftSms $build'),
         ],
       ),
+      const GroupLabel('Backup'),
+      BackupCard(work: _backup, files: widget.files, onRestored: _reload),
     ];
   }
 

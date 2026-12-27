@@ -22,13 +22,15 @@ Every message in these pictures is made up.
   you look at the list before you turn that on, starred ones are kept, and there is no Undo for it.
 - **Knows two SIMs:** each message says which SIM it came to. A reply goes out from the SIM of the chat's last message,
   and you can switch it.
+- **Backs up what your phone doesn't keep:** stars, the tabs you moved senders to and what you have read, in one file
+  without any message text. The messages themselves stay in your phone's own store.
 - **Works in light and dark**, with large text, and with a screen reader.
 
 It needs Android 8 or newer.
 
-**Not there yet:** RCS chat, scheduled messages, backup, and **picture messages (MMS)**. While Sift SMS is your SMS
-app, a picture message sent to you is lost: Sift SMS tells you one came, but can't keep it, and no other app gets it
-later.
+**Not there yet:** RCS chat, scheduled messages, a backup of the messages themselves, and **picture messages (MMS)**.
+While Sift SMS is your SMS app, a picture message sent to you is lost: Sift SMS tells you one came, but can't keep it,
+and no other app gets it later.
 
 ## Install
 
@@ -43,7 +45,7 @@ install it from a computer, as below.
 
 Only install it from this page. Each release lists the SHA-256 of its files, so you can check what you downloaded. A
 copy you built yourself has a different signature: to change between the two you uninstall first, which loses your
-stars and settings. Your messages stay on the phone.
+stars and settings: back up first, in Storage, and restore after. Your messages stay on the phone.
 
 ## Privacy
 

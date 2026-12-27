@@ -209,6 +209,13 @@ class SmsAppHost(private val activity: Activity) : SmsAppApi {
   override fun flashMessages(callback: (Result<List<MessageRef>>) -> Unit) =
     run(callback) { FlashLog.of(context).all() }
 
+  override fun restoreLogs(delivery: List<DeliveryState>, flash: List<MessageRef>, callback: (Result<Unit>) -> Unit) =
+    run(callback) {
+      // One transaction each: thousands of rows, and none of them alone.
+      DeliveryLog.of(context).restore(delivery)
+      FlashLog.of(context).restore(flash.map { it.id to it.date })
+    }
+
   fun dispose() {
     pendingRole = null
     worker.shutdown()

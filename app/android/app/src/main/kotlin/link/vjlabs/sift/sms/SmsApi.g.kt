@@ -394,9 +394,7 @@ data class ContactNumber (
   val contactId: Long? = null,
   /** "Mobile", "Work", "Home" or the label you typed; null when unknown. */
   val label: String? = null,
-  /**
-   * Android's phone type (2 = mobile), whatever the phone's language.
-   */
+  /** Android's phone type (2 = mobile), whatever the phone's language. */
   val type: Long? = null
 )
  {
@@ -896,8 +894,8 @@ interface SmsAppApi {
    */
   fun openNotificationSettings()
   /**
-   * This build's number, as Android has it: the version name is 0.1.0
-   * in every build.
+   * This build's number, as Android has it: it goes up with every
+   * build.
    */
   fun buildNumber(): Long
   /** Active SIMs; empty without READ_PHONE_STATE or with no SIM. */
@@ -926,12 +924,16 @@ interface SmsAppApi {
   /** Sent / delivered times of messages Sift SMS sent (for the ticks). */
   fun deliveryStates(ids: List<Long>, callback: (Result<List<DeliveryState>>) -> Unit)
   /**
-   * Every received message Sift SMS recorded as a flash SMS (class 0). Some may be gone from the store: match id and date.
+   * Every received message Sift SMS recorded as a flash SMS (class 0). Some
+   * may be gone from the store: match id and date.
    */
   fun flashMessages(callback: (Result<List<MessageRef>>) -> Unit)
   /**
-   * The phone's dialer with [number] filled in — nothing is dialled.
+   * Sent / delivered times and flash marks from a backup. A message
+   * already known here keeps its own.
    */
+  fun restoreLogs(delivery: List<DeliveryState>, flash: List<MessageRef>, callback: (Result<Unit>) -> Unit)
+  /** The phone's dialer with [number] filled in — nothing is dialled. */
   fun openDialer(number: String)
   /** Android's add-contact screen with [number] filled in. */
   fun addContact(number: String)
@@ -1200,6 +1202,26 @@ interface SmsAppApi {
               } else {
                 val data = result.getOrNull()
                 reply.reply(SmsApiPigeonUtils.wrapResult(data))
+              }
+            }
+          }
+        } else {
+          channel.setMessageHandler(null)
+        }
+      }
+      run {
+        val channel = BasicMessageChannel<Any?>(binaryMessenger, "dev.flutter.pigeon.sift.SmsAppApi.restoreLogs$separatedMessageChannelSuffix", codec)
+        if (api != null) {
+          channel.setMessageHandler { message, reply ->
+            val args = message as List<Any?>
+            val deliveryArg = args[0] as List<DeliveryState>
+            val flashArg = args[1] as List<MessageRef>
+            api.restoreLogs(deliveryArg, flashArg) { result: Result<Unit> ->
+              val error = result.exceptionOrNull()
+              if (error != null) {
+                reply.reply(SmsApiPigeonUtils.wrapError(error))
+              } else {
+                reply.reply(SmsApiPigeonUtils.wrapResult(null))
               }
             }
           }

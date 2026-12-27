@@ -7,6 +7,7 @@ import 'features/sms/data/sms_repository.dart';
 import 'features/sms/data/sms_source.dart';
 import 'features/sms/ui/compose/compose_screen.dart';
 import 'features/sms/ui/inbox/inbox_screen.dart';
+import 'shell/backup.dart';
 import 'shell/launch_targets.dart';
 import 'shell/module_app.dart';
 
@@ -56,7 +57,9 @@ class MessagesApp extends StatelessWidget {
     if (target != LaunchTargets.sms && compose == null) return;
     // Down to the plain inbox: picked chats are let go too, so the
     // next tap opens the new message's chat instead of ticking it.
-    nav.popUntil((r) => r.isFirst && !r.willHandlePopInternally);
+    nav.popUntil(
+      (r) => (r.isFirst && !r.willHandlePopInternally) || BackupCard.isBusy(r),
+    );
     if (compose != null) {
       nav.push(
         MaterialPageRoute<void>(

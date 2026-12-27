@@ -41,6 +41,16 @@ String when(int epochMs, {DateTime? now}) {
   return label == 'Today' ? clock(epochMs) : label;
 }
 
+/// In a sentence: "today, 9:40 PM", "yesterday, 9:40 PM", "on
+/// Sat 9 Jan, 9:40 PM".
+String madeOn(int epochMs, DateTime now) {
+  final label = day(epochMs, now: now);
+  final name = label == 'Today' || label == 'Yesterday'
+      ? label.toLowerCase()
+      : 'on $label';
+  return '$name, ${clock(epochMs)}';
+}
+
 /// Midnight this morning, on the phone's clock.
 int startOfToday([DateTime? now]) {
   final n = now ?? DateTime.now();

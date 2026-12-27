@@ -754,6 +754,25 @@ class SiftDb extends _$SiftDb {
     return {for (final r in rows) r.read<int>('category'): r.read<int>('n')};
   }
 
+  /// A backup's stars and seen marks, all or none. A star already
+  /// here stays as it is; of two seen marks the later one counts.
+  Future<void> addBackup({
+    required List<StarsCompanion> starRows,
+    required List<SeenCompanion> seenRows,
+  }) => batch((b) {
+    b.insertAll(stars, starRows, mode: InsertMode.insertOrIgnore);
+    b.insertAll(
+      seen,
+      seenRows,
+      onConflict: DoUpdate.withExcluded(
+        ($SeenTable old, $SeenTable excluded) =>
+            SeenCompanion.custom(untilMs: excluded.untilMs),
+        where: ($SeenTable old, $SeenTable excluded) =>
+            old.untilMs.isSmallerThan(excluded.untilMs),
+      ),
+    );
+  });
+
   /// The `WHERE` part for one conversation: by sender key, or by phone
   /// thread for a sender with no usable address (as [watchConversation]):
   /// only its nameless messages, should a known sender's share the thread

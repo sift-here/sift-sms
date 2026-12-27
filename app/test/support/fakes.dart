@@ -368,4 +368,20 @@ class FakeSmsApp implements SmsApp {
 
   @override
   Future<List<MessageKey>> flashKeys() async => List.of(flash);
+
+  /// As the phone does it, one already here stays as it is.
+  @override
+  Future<void> restoreLogs(
+    List<DeliveryState> delivery,
+    List<MessageKey> flash,
+  ) async {
+    for (final d in delivery) {
+      if (this.delivery.every((h) => h.id != d.id || h.date != d.date)) {
+        this.delivery.add(d);
+      }
+    }
+    for (final k in flash) {
+      if (!this.flash.contains(k)) this.flash.add(k);
+    }
+  }
 }

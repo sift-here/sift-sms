@@ -17,6 +17,8 @@ abstract class SiftActivity : FlutterActivity() {
   /** The target a launch asked for, until Dart takes it. */
   private var pendingTarget: String? = null
   private var launchChannel: MethodChannel? = null
+  private var backupChannel: MethodChannel? = null
+  private var backupFiles: BackupFiles? = null
 
   /** This app's target in [intent]'s [EXTRA_TARGET], or null for anything else. */
   protected abstract fun targetOf(intent: Intent): String?
@@ -42,6 +44,10 @@ abstract class SiftActivity : FlutterActivity() {
   override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
     super.configureFlutterEngine(flutterEngine)
     configureModule(flutterEngine)
+    // Android's file screens for Back up and Restore.
+    val files = BackupFiles(this).also { backupFiles = it }
+    backupChannel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, BACKUP_CHANNEL)
+      .also { it.setMethodCallHandler(files) }
     launchChannel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, LAUNCH_CHANNEL).also {
       it.setMethodCallHandler { call, result ->
         when (call.method) {
@@ -72,7 +78,18 @@ abstract class SiftActivity : FlutterActivity() {
     if (channel == null) pendingTarget = target else channel.invokeMethod("open", target)
   }
 
+  @Deprecated("FlutterActivity still routes results here")
+  override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+    if (backupFiles?.onActivityResult(requestCode, resultCode, data) == true) return
+    @Suppress("DEPRECATION")
+    super.onActivityResult(requestCode, resultCode, data)
+  }
+
   override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+    backupChannel?.setMethodCallHandler(null)
+    backupChannel = null
+    backupFiles?.dispose()
+    backupFiles = null
     launchChannel?.setMethodCallHandler(null)
     launchChannel = null
     cleanUpModule(flutterEngine)
@@ -108,5 +125,6 @@ abstract class SiftActivity : FlutterActivity() {
     /** The target a notification, ComposeActivity or a shortcut puts on its intent. */
     const val EXTRA_TARGET = "link.vjlabs.sift.TARGET"
     private const val LAUNCH_CHANNEL = "sift/launch"
+    private const val BACKUP_CHANNEL = "sift/backup"
   }
 }

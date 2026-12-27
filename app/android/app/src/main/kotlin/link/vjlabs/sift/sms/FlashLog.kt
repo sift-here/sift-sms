@@ -30,6 +30,17 @@ class FlashLog private constructor(context: Context) :
     writableDatabase.insertWithOnConflict("flash", null, values, SQLiteDatabase.CONFLICT_IGNORE)
   }
 
+  /** Marks from a backup, all or none. */
+  fun restore(refs: List<Pair<Long, Long>>) = writableDatabase.run {
+    beginTransaction()
+    try {
+      for ((id, date) in refs) add(id, date)
+      setTransactionSuccessful()
+    } finally {
+      endTransaction()
+    }
+  }
+
   /** Deleted messages: their mark would otherwise wait for a reused id. */
   fun forget(refs: List<Pair<Long, Long>>) {
     val db = writableDatabase

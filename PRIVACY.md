@@ -14,8 +14,9 @@ analytics and no crash reports.
   came as flash SMS, and when a message you sent went out and was delivered. They go when you uninstall it. Whether a
   message was read, and whether a sent one was delivered, is also written next to it in Android's own store.
 
-Sift SMS's own copy, stars and settings are not in Android's cloud backup or its transfer to a new phone. **Your phone's
-own backup may still include your SMS and contacts:** that is a setting of the phone, whichever SMS app you use.
+Sift SMS's own copy, stars and settings are not in Android's cloud backup or its transfer to a new phone. A backup you
+make yourself, below, takes the stars and most of the settings along. **Your phone's own backup may still include your
+SMS and contacts:** that is a setting of the phone, whichever SMS app you use.
 
 ## What leaves the app
 
@@ -24,6 +25,11 @@ own backup may still include your SMS and contacts:** that is a setting of the p
   them, as with any SMS app.
 - A link, number or address you tap, opened in your browser, phone or mail app.
 - A number you add to your contacts, given to the contacts app.
+- A backup, if you make one. Storage, Back up, saves one file where you say in Android's own file screen. **No message
+  text is in it.** It holds your stars, the tabs you moved senders to, how far you have read each chat, which messages
+  were flash SMS, when the ones you sent went out and were delivered, and how long codes are kept. To find those
+  messages again it names each by its time, its length, and the number or sender it came from or went to. The file is
+  not locked, and uninstalling doesn't delete it.
 - Text you share, given to the app you pick. Text you copy goes to Android's clipboard.
 
 ## What it deletes

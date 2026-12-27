@@ -93,6 +93,13 @@ abstract class SmsApp {
   /// gone from the store, so callers match id and date.
   Future<List<MessageKey>> flashKeys();
 
+  /// Sent and delivered times, and flash marks, from a backup; one
+  /// already here stays as it is.
+  Future<void> restoreLogs(
+    List<DeliveryState> delivery,
+    List<MessageKey> flash,
+  );
+
   /// Deletes from the phone's store; how many went (0 when not default).
   Future<int> deleteMessages(List<MessageKey> keys);
 
@@ -171,6 +178,14 @@ class PigeonSmsApp implements SmsApp {
   Future<List<MessageKey>> flashKeys() async => [
     for (final r in await _api.flashMessages()) (id: r.id, date: r.date),
   ];
+
+  @override
+  Future<void> restoreLogs(
+    List<DeliveryState> delivery,
+    List<MessageKey> flash,
+  ) => _api.restoreLogs(delivery, [
+    for (final k in flash) MessageRef(id: k.id, date: k.date),
+  ]);
 
   @override
   Future<void> openDialer(String number) => _api.openDialer(number);

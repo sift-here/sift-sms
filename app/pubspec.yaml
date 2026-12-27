@@ -1,7 +1,7 @@
 name: sift_sms
 description: "Sift SMS, an SMS app for Android that sorts your messages on the phone"
 publish_to: 'none'
-version: 0.1.0+7
+version: 0.1.1+8
 
 environment:
   sdk: ^3.11.4
